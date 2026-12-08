@@ -1,0 +1,1 @@
+export const level={number:8,name:'Abyssal Kiln',focus:'Manage high pressure with little spare time.'};

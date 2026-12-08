@@ -1,0 +1,1 @@
+export const level={number:6,name:'Drowned Foundry',focus:'Complete cycles in a shorter safe window.'};

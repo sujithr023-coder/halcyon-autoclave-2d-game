@@ -1,0 +1,1 @@
+export const level={number:4,name:'Moonglass Basin',focus:'Handle faster eddies and alternating friction states.'};

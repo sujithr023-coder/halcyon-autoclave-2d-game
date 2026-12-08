@@ -1,0 +1,1 @@
+export const level={number:2,name:'Tideline Gallery',focus:'Build confidence with a longer pressure window and no eddies.'};

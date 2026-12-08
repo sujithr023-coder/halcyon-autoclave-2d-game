@@ -1,0 +1,1 @@
+export const level={number:1,name:'Sheltered Cove',focus:'Learn valve cycling and room friction without active eddies.'};
